@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #800000;
+  --color-brand-dark: #600000;
+  --color-surface: #121212;
+  --color-surface-light: #1e1e1e;
+  
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+.glass-panel {
+  @apply bg-surface-light/80 backdrop-blur-md border border-white/5;
+}
+
+.nav-active {
+  @apply text-brand;
+}
